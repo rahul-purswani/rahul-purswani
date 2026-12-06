@@ -8,7 +8,7 @@
 👨‍💻 I’m currently working on developing an LLM for my university, KUChat — super excited about this project!
 
 ### How to reach me 💬
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)] (https://www.linkedin.com/in/rahul7218/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul7218/)
 [![X](https://img.shields.io/badge/X-000?style=for-the-badge&logo=x)](https://x.com/_rahulpurswani)
 
 ### [Click here](https://rahulp.dev/) to checkout my website. Some of my featured projects ⬇
