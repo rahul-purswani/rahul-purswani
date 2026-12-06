@@ -9,7 +9,7 @@
 
 ### How to reach me 💬
 [<img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" height="25" />](https://www.linkedin.com/in/rahul7218/)
-<img src="https://img.shields.io/badge/contactme@rahulp.dev-D14836?logo=gmail&logoColor=white" height="25" /> 
-![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/:user)
+![X (formerly Twitter) URL](https://img.shields.io/twitter/[url](https://x.com/_rahulpurswani))
+
 
 ### [Click here](https://rahulp.dev/) to checkout my website. Some of my featured projects ⬇
